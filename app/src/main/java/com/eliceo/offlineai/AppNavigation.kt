@@ -95,12 +95,10 @@ private object Routes {
 }
 
 // ============================================================================================
-// TODO(play-store): PRIVACY POLICY URL - swap in your final GitHub Pages link once published.
-// The page itself lives in docs/index.html. After enabling GitHub Pages (Settings > Pages >
-// Deploy from branch > main /docs) it is served at https://<github-user>.github.io/<repo>/
-// Use the exact same URL in Play Console > App content > Privacy policy.
+// PRIVACY POLICY URL (live). Source: docs/index.html, served by GitHub Pages from main /docs.
+// Use this exact URL in Play Console > App content > Privacy policy.
 // ============================================================================================
-private const val PRIVACY_POLICY_URL = "https://eliceo.github.io/almanoos-privacy/"
+private const val PRIVACY_POLICY_URL = "https://elilceo.github.io/OfflineAi/"
 
 @Composable
 fun AppNavigation(
