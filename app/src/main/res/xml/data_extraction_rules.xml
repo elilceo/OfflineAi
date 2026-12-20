@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-   Android 12+ backup rules. AlmanoOS promises "no cloud": chat history and settings never go to
+   Android 12+ backup rules. Palma promises "no cloud": chat history and settings never go to
    Google Drive backups. Phone-to-phone transfer (cable / local) may move chats and settings to the
    user's new phone, but not the multi-GB model files, which are re-extracted or re-downloaded.
 -->

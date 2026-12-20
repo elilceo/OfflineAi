@@ -276,7 +276,7 @@ class ModelRepository(context: Context) {
                     instanceFollowRedirects = false
                     connectTimeout = 20_000
                     readTimeout = 30_000
-                    setRequestProperty("User-Agent", "AlmanoOS-Android/1.1")
+                    setRequestProperty("User-Agent", "Palma-Android/1.1")
                     if (resumeFrom > 0L) setRequestProperty("Range", "bytes=$resumeFrom-")
                 }
                 connection = conn
@@ -600,6 +600,7 @@ class ModelRepository(context: Context) {
         private const val DEFAULT_1B_SIZE_BYTES = 584_417_280L
         private const val MIN_VALID_MODEL_BYTES = 10_000_000L
         private const val STORAGE_SAFETY_BUFFER_BYTES = 150_000_000L
+        // Legacy file name from the AlmanoOS era. Renaming it would reset existing users' model choice.
         private const val PREFS_NAME = "almano_model_prefs"
         private const val KEY_ACTIVE_MODEL = "active_model_id"
         private const val KEY_CUSTOM_MODELS = "custom_models_json"

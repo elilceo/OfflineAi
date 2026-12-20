@@ -151,7 +151,7 @@ object AppStrings {
         close = "Close",
         back = "Back",
 
-        modelShortName = "AlmanoOS",
+        modelShortName = "Palma",
         modelFullName = "Gemma 3 1B (Light)",
         modelOnDeviceTag = "Runs locally · 100% offline",
         manageModels = "Manage or import models…",
@@ -165,7 +165,7 @@ object AppStrings {
         modelNotInstalledTitle = "Model file not found",
         modelNotInstalledSubtitle = "Open Models to import a .litertlm file or reinstall from Google Play.",
         switchToBuiltIn = "Switch to Gemma 3 1B",
-        sendsWhenReady = "Sends when AlmanoOS is ready",
+        sendsWhenReady = "Sends when Palma is ready",
         suggestionChips = listOf(
             "Explain a confusing letter in plain words",
             "Help me write a short resume summary",
@@ -209,7 +209,7 @@ object AppStrings {
         modelStatusLoading = "Loading into memory…",
         modelStatusNotInstalled = "Not installed",
         modelStatusError = "Error loading model",
-        modelsDescription = "AlmanoOS includes Gemma 3 1B by default. Download a stronger model on Wi-Fi or import any .litertlm file if your phone has extra RAM.",
+        modelsDescription = "Palma includes Gemma 3 1B by default. Download a stronger model on Wi-Fi or import any .litertlm file if your phone has extra RAM.",
         deviceSpecsTitle = "This device",
         importModelButton = "Import .litertlm model",
         importingModel = "Importing model…",
@@ -278,7 +278,7 @@ object AppStrings {
         close = "Cerrar",
         back = "Volver",
 
-        modelShortName = "AlmanoOS",
+        modelShortName = "Palma",
         modelFullName = "Gemma 3 1B (Ligero)",
         modelOnDeviceTag = "Funciona local · 100% sin conexión",
         manageModels = "Administrar o importar modelos…",
@@ -292,7 +292,7 @@ object AppStrings {
         modelNotInstalledTitle = "Modelo no encontrado",
         modelNotInstalledSubtitle = "Abre Modelos para importar un archivo .litertlm o reinstala desde Google Play.",
         switchToBuiltIn = "Cambiar a Gemma 3 1B",
-        sendsWhenReady = "Se enviará cuando AlmanoOS esté listo",
+        sendsWhenReady = "Se enviará cuando Palma termine de cargar",
         suggestionChips = listOf(
             "Explícame una carta difícil en palabras simples",
             "Ayúdame a escribir un resumen para mi currículum",
@@ -336,7 +336,7 @@ object AppStrings {
         modelStatusLoading = "Cargando en memoria…",
         modelStatusNotInstalled = "No instalado",
         modelStatusError = "Error al cargar el modelo",
-        modelsDescription = "AlmanoOS incluye Gemma 3 1B por defecto. Descarga un modelo más fuerte con Wi-Fi o importa cualquier archivo .litertlm si tu teléfono tiene más RAM.",
+        modelsDescription = "Palma incluye Gemma 3 1B por defecto. Descarga un modelo más fuerte con Wi-Fi o importa cualquier archivo .litertlm si tu teléfono tiene más RAM.",
         deviceSpecsTitle = "Este dispositivo",
         importModelButton = "Importar modelo .litertlm",
         importingModel = "Importando modelo…",

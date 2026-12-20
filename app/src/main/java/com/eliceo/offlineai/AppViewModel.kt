@@ -42,6 +42,7 @@ class AppViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     private companion object {
+        // Legacy file name from the AlmanoOS era. Renaming it would reset existing users' settings.
         const val PREFS_NAME = "almano_app_prefs"
         const val KEY_LANGUAGE = "language"
     }

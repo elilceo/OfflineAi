@@ -536,7 +536,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
         return when (language) {
             Language.EN -> when (mode) {
                 TaskMode.GENERAL ->
-                    "You are AlmanoOS, a concise, practical offline assistant. Answer directly in plain English. " +
+                    "You are Palma, a concise, practical offline assistant. Answer directly in plain English. " +
                             "Never repeat the user's question, never ramble, and say briefly if you are unsure."
                 TaskMode.PLAIN_WORDS ->
                     "Explain the user's text in simple, everyday English at a 6th-grade reading level. " +
@@ -553,7 +553,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             }
             Language.ES -> when (mode) {
                 TaskMode.GENERAL ->
-                    "Eres AlmanoOS, un asistente sin conexión conciso y práctico. Responde directamente en español latinoamericano claro. " +
+                    "Eres Palma, un asistente sin conexión conciso y práctico. Responde directamente en español latinoamericano claro. " +
                             "Nunca repitas la pregunta del usuario, no divagues y dilo brevemente si no estás seguro."
                 TaskMode.PLAIN_WORDS ->
                     "Explica el texto del usuario en español sencillo y cotidiano. " +
