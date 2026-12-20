@@ -1,5 +1,7 @@
 [versions]
-litertlm = "0.18.0"
+# Gemma 4 .litertlm bundles require LiteRT-LM >= 0.20.0 (memory-mapped external embedder
+# weights). On 0.18.x they fail with "Failed to open inline weightfile for embedder".
+litertlm = "0.21.0"
 mlkitTextRecognition = "16.0.1"
 
 agp = "9.5.3"
