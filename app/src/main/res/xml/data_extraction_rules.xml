@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Android 12+ backup rules. AlmanoOS promises "no cloud": chat history and settings never go to
+   Google Drive backups. Phone-to-phone transfer (cable / local) may move chats and settings to the
+   user's new phone, but not the multi-GB model files, which are re-extracted or re-downloaded.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="external" path="." />
+        <exclude domain="file" path="models/" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------------------
+# AlmanoOS (com.eliceo.offlineai) — Android / Gradle / Kotlin
+# ---------------------------------------------------------------------------
+
+# Build outputs
+build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+
+# Gradle / Kotlin caches
+.gradle/
+.kotlin/
+
+# Local machine config (SDK path, secrets)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.navigation/
+*.hprof
+
+# Signing keys and secrets: never commit these
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json
+
+# Logs and temp files
+*.log
+*.tmp
+*.part
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ---------------------------------------------------------------------------
+# Built-in AI model (584 MB). Too large for normal git (GitHub rejects files
+# over 100 MB). Keep it locally; it ships through the :ai_base_model Play Asset
+# Delivery pack. To version it instead, remove this line and use Git LFS:
+#   git lfs install && git lfs track "*.litertlm"
+# ---------------------------------------------------------------------------
+*.litertlm

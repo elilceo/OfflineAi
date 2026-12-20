@@ -1,0 +1,31 @@
+# Add project specific R8 rules here.
+# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+#
+# For more details, see
+#   https://d.android.com/r/tools/r8/keep-rules
+
+# If your project uses WebView with JS, uncomment the following
+# and specify the fully qualified class name to the JavaScript interface
+# class:
+#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
+#   public *;
+#}
+
+# --- LiteRT-LM -------------------------------------------------------------------------------
+# The litertlm-android 0.18.0 AAR ships no consumer ProGuard rules. Its native library calls
+# back into these Kotlin/Java classes over JNI by name, so renaming or stripping them crashes
+# model loading / generation in release builds only.
+-keep class com.google.ai.edge.litertlm.** { *; }
+-keepclassmembers class com.google.ai.edge.litertlm.** { native <methods>; }
+-dontwarn com.google.ai.edge.litertlm.**
+
+# --- ML Kit Text Recognition -----------------------------------------------------------------
+# ML Kit ships its own consumer rules; these are a belt-and-braces guard for the on-device
+# OCR pipeline (component registrars are discovered reflectively).
+-keep class com.google.mlkit.** { *; }
+-keep class com.google.android.gms.internal.mlkit_vision_text_common.** { *; }
+-keep class com.google.android.gms.internal.mlkit_vision_common.** { *; }
+-dontwarn com.google.mlkit.**
+
+# --- General native safety -------------------------------------------------------------------
+-keepclasseswithmembernames,includedescriptorclasses class * { native <methods>; }
