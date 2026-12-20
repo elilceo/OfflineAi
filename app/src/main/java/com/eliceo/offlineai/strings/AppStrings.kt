@@ -232,7 +232,7 @@ object AppStrings {
         privacyPolicyLabel = "Privacy Policy",
         modelAttribution = "Powered by Google Gemma & LiteRT-LM",
         creditsLabel = "Credits",
-        creditsText = "Built by Eliceo Lucero · Free offline access for everyone",
+        creditsText = "Built by Eliceo A Lucero Pacheco · Free offline access for everyone",
         openLinkFailed = "No browser found to open the link.",
 
         voiceError = "Voice input didn't work. Make sure offline speech for your language is installed, then try again.",
@@ -359,7 +359,7 @@ object AppStrings {
         privacyPolicyLabel = "Política de privacidad",
         modelAttribution = "Impulsado por Google Gemma y LiteRT-LM",
         creditsLabel = "Créditos",
-        creditsText = "Creado por Eliceo Lucero · Acceso gratuito sin conexión para todos",
+        creditsText = "Creado por Eliceo A Lucero Pacheco · Acceso gratuito sin conexión para todos",
         openLinkFailed = "No se encontró un navegador para abrir el enlace.",
 
         voiceError = "La entrada de voz no funcionó. Verifica que la voz sin conexión para tu idioma esté instalada e intenta de nuevo.",
